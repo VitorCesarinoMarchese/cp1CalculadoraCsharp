@@ -1,4 +1,4 @@
-# Checkpoint 1 - Desenvolver uma calculadora em aplicação Console C #
+# Checkpoint 1 - Desenvolver uma calculadora em aplicação Console C
 
 ## Grupo
 
@@ -11,10 +11,10 @@
 ## Prints
 
 1. Evidência opções da calculadora carregada [Evidência opções da calculadora carregada](./prints/opcoesCalculadoraCarregada.png)
-2. Evidência Soma [Evidência Soma](./prints/opcaoSoma.png)
-3. Evidência Subtração [Evidência Subtração](./prints/opcaoSub.png)
-4. Evidência Multiplicação [Evidência Multiplicação](./prints/opcaoMulti.png)
-   5.Evidência Divisão [Evidência Divisão](./prints/opcaoDiv.png)
+2. Evidência Soma ![Evidência Soma](./prints/opcaoSoma.png)
+3. Evidência Subtração ![Evidência Subtração](./prints/opcaoSub.png)
+4. Evidência Multiplicação ![Evidência Multiplicação](./prints/opcaoMulti.png)
+   5.Evidência Divisão ![Evidência Divisão](./prints/opcaoDiv.png)
 
 ## Enunciado
 
